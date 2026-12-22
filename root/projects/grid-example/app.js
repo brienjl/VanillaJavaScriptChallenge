@@ -27,3 +27,19 @@ let counter = setInterval(function() {
     document.getElementById("secs").innerHTML = seconds;
 
 }, 1000); // Update every second
+
+const watchedButton = document.querySelector(".watched-button");
+
+watchedButton.addEventListener("click", function () {
+    console.log('button triggered')
+    const card = watchedButton.closest(".card");
+
+    card.classList.toggle("watched");
+
+    const isWatched = card.classList.contains("watched");
+
+    watchedButton.setAttribute("aria-pressed", isWatched);
+    watchedButton.textContent = isWatched
+        ? "✓ Watched"
+        : "Mark Watched";
+});

@@ -232,6 +232,32 @@
         color: white;
         background-position: left 1.4em;
 }
+    .watched-button {
+        position: relative;
+        z-index: 10;
+
+        margin: 1rem;
+        padding: 0.5rem 1rem;
+
+        border: 2px solid white;
+        border-radius: 4px;
+
+        background: var(--black);
+        color: var(--white);
+
+        font-family: var(--font-family);
+        font-weight: 700;
+
+        cursor: pointer;
+}
+
+    .card.watched {
+        filter: grayscale(80%) opacity(50%);
+}
+
+    .card.watched .watched-button {
+        background: var(--clr-primary-500);
+}
 
 }
 
